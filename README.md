@@ -642,3 +642,6 @@ pub fn Ortho(l: f64, r: f64, b: f64, t: f64, n: f64, f: f64) { unsafe { libdrago
 pub fn PushMatrix() { unsafe { libdragon_sys::glPushMatrix() } }
 #[inline(always)]
 pub fn PopMatrix() { unsafe { libdragon_sys::glPopMatrix() } }
+
+803:pub fn Color4f(r: f32, g: f32, b: f32, a: f32) { unsafe { libdragon_sys::glColor4f(r, g, b, a) } }
+835:pub fn Color4fv(v: &[f32]) { unsafe { libdragon_sys::glColor4fv(v.as_ptr()) } }
