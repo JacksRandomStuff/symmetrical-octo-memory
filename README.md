@@ -630,3 +630,15 @@ build-release:
 build-release-verbose:
     cargo build --release --verbose
     @just lb-finish-rom
+
+    pub fn Scalef(x: f32, y: f32, z: f32) { unsafe { libdragon_sys::glScalef(x, y, z) } }
+#[inline(always)]
+pub fn Scaled(x: f64, y: f64, z: f64) { unsafe { libdragon_sys::glScaled(x, y, z) } }
+#[inline(always)]
+pub fn Frustum(l: f64, r: f64, b: f64, t: f64, n: f64, f: f64) { unsafe { libdragon_sys::glFrustum(l, r, b, t, n, f) } }
+#[inline(always)]
+pub fn Ortho(l: f64, r: f64, b: f64, t: f64, n: f64, f: f64) { unsafe { libdragon_sys::glOrtho(l, r, b, t, n, f) } }
+#[inline(always)]
+pub fn PushMatrix() { unsafe { libdragon_sys::glPushMatrix() } }
+#[inline(always)]
+pub fn PopMatrix() { unsafe { libdragon_sys::glPopMatrix() } }
