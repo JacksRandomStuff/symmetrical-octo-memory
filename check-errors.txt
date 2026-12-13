@@ -1,0 +1,2977 @@
+warning: unused config key `unstable.json-target-spec` in `/home/kelvin/IsometricMario/.cargo/config.toml`
+   Compiling libdragon-sys v0.1.0 (https://github.com/sarchar/libdragon-rs.git#63ca1826)
+    Checking memchr v2.7.1
+    Checking cty v0.2.2
+   Compiling paste v1.0.14
+error[E0463]: can't find crate for `core`
+  |
+  = note: the `mips-nintendo64-none` target may not be installed
+  = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+  = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `compiler_builtins`
+
+For more information about this error, try `rustc --explain E0463`.
+error: could not compile `cty` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error[E0463]: can't find crate for `core`
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:28:5
+   |
+28 | use core::cmp;
+   |     ^^^^ can't find crate
+   |
+   = note: the `mips-nintendo64-none` target may not be installed
+   = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+   = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+ --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/cow.rs:1:5
+  |
+1 | use core::ops;
+  |     ^^^^ can't find crate
+  |
+  = note: the `mips-nintendo64-none` target may not be installed
+  = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+  = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+ --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:1:5
+  |
+1 | use core::iter::Rev;
+  |     ^^^^ can't find crate
+  |
+  = note: the `mips-nintendo64-none` target may not be installed
+  = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+  = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:34:3
+   |
+34 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:155:9
+    |
+155 |         debug_assert!(cur > start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:159:9
+    |
+159 |         debug_assert!(end.sub(One::LOOP_BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:161:13
+    |
+161 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:217:9
+    |
+217 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:222:13
+    |
+222 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:302:3
+    |
+302 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:351:3
+    |
+351 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:465:9
+    |
+465 |         debug_assert!(cur > start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:466:9
+    |
+466 |         debug_assert!(end.sub(USIZE_BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:468:13
+    |
+468 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:523:9
+    |
+523 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:525:13
+    |
+525 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:567:3
+    |
+567 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:607:3
+    |
+607 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:729:9
+    |
+729 |         debug_assert!(cur > start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:730:9
+    |
+730 |         debug_assert!(end.sub(USIZE_BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:732:13
+    |
+732 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:787:9
+    |
+787 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:789:13
+    |
+789 |             debug_assert_eq!(0, cur.as_usize() % USIZE_BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:835:3
+    |
+835 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:34:3
+   |
+34 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:134:3
+    |
+134 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `assert_ne` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:195:9
+    |
+195 |         assert_ne!(index1, index2);
+    |         ^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:68:3
+   |
+68 | #[derive(Clone, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:179:3
+    |
+179 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:284:3
+    |
+284 | #[derive(Clone, Copy, Debug, Default, Eq, PartialEq)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:36:3
+   |
+36 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:40:3
+   |
+40 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:79:3
+   |
+79 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:427:3
+    |
+427 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:482:3
+    |
+482 | #[derive(Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:589:3
+    |
+589 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:608:3
+    |
+608 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:650:3
+    |
+650 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:99:3
+   |
+99 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:152:9
+    |
+152 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:156:9
+    |
+156 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:170:9
+    |
+170 |         debug_assert!(cur > start && end.sub(V::BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:173:17
+    |
+173 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:203:21
+    |
+203 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:213:13
+    |
+213 |             debug_assert!(end.distance(cur) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:224:13
+    |
+224 |             debug_assert!(end.distance(cur) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:226:13
+    |
+226 |             debug_assert_eq!(end.distance(cur), V::BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:263:9
+    |
+263 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:267:9
+    |
+267 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:278:9
+    |
+278 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:281:17
+    |
+281 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:312:21
+    |
+312 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:318:13
+    |
+318 |             debug_assert!(cur.distance(start) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:325:13
+    |
+325 |             debug_assert!(cur.distance(start) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:354:9
+    |
+354 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:358:9
+    |
+358 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:369:9
+    |
+369 |         debug_assert!(cur > start && end.sub(V::BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:372:17
+    |
+372 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:393:13
+    |
+393 |             debug_assert!(end.distance(cur) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:436:3
+    |
+436 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:502:9
+    |
+502 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:506:9
+    |
+506 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:520:9
+    |
+520 |         debug_assert!(cur > start && end.sub(V::BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:523:17
+    |
+523 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:541:21
+    |
+541 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:551:13
+    |
+551 |             debug_assert!(end.distance(cur) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:562:13
+    |
+562 |             debug_assert!(end.distance(cur) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:564:13
+    |
+564 |             debug_assert_eq!(end.distance(cur), V::BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:601:9
+    |
+601 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:605:9
+    |
+605 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:616:9
+    |
+616 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:619:17
+    |
+619 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:638:21
+    |
+638 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:644:13
+    |
+644 |             debug_assert!(cur.distance(start) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:651:13
+    |
+651 |             debug_assert!(cur.distance(start) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:694:3
+    |
+694 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:774:9
+    |
+774 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:778:9
+    |
+778 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:792:9
+    |
+792 |         debug_assert!(cur > start && end.sub(V::BYTES) >= start);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:795:17
+    |
+795 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:823:21
+    |
+823 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:833:13
+    |
+833 |             debug_assert!(end.distance(cur) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:844:13
+    |
+844 |             debug_assert!(end.distance(cur) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:846:13
+    |
+846 |             debug_assert_eq!(end.distance(cur), V::BYTES);
+    |             ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:883:9
+    |
+883 |         debug_assert!(V::BYTES <= 32, "vector cannot be bigger than 32 bytes");
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:887:9
+    |
+887 |         debug_assert!(
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:898:9
+    |
+898 |         debug_assert!(start <= cur && cur <= end);
+    |         ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:901:17
+    |
+901 |                 debug_assert_eq!(0, cur.as_usize() % V::BYTES);
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:930:21
+    |
+930 |                     debug_assert!(mask.has_non_zero());
+    |                     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:936:13
+    |
+936 |             debug_assert!(cur.distance(start) >= V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:943:13
+    |
+943 |             debug_assert!(cur.distance(start) < V::BYTES);
+    |             ^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:998:3
+    |
+998 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1153:5
+     |
+1153 |     debug_assert!(start <= end);
+     |     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1179:5
+     |
+1179 |     debug_assert!(start <= end);
+     |     ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1204:5
+     |
+1204 |     debug_assert!(start <= end);
+     |     ^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:34:3
+   |
+34 | #[derive(Clone, Copy, Debug)]
+   |   ^^^^^^
+
+error: cannot find macro `assert` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:85:9
+   |
+85 |         assert!(
+   |         ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:112:13
+    |
+112 |             debug_assert!(
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:122:13
+    |
+122 |             debug_assert!(
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:127:13
+    |
+127 |             debug_assert!(
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:132:13
+    |
+132 |             debug_assert!(
+    |             ^^^^^^^^^^^^
+
+error: cannot find macro `assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:174:9
+    |
+174 |         assert!(
+    |         ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/cow.rs:10:3
+   |
+10 | #[derive(Clone, Debug)]
+   |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/cow.rs:24:3
+   |
+24 | #[derive(Clone, Debug)]
+   |   ^^^^^^
+
+error: cannot find macro `assert` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/ext.rs:49:9
+   |
+49 |         assert!(self.is_ascii());
+   |         ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:287:3
+    |
+287 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:363:3
+    |
+363 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:431:3
+    |
+431 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:32:3
+   |
+32 | #[derive(Clone)]
+   |   ^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:60:17
+   |
+60 |                 debug_assert_eq!(1, needle.len());
+   |                 ^^^^^^^^^^^^^^^
+
+error: cannot find macro `debug_assert_ne` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:72:9
+   |
+72 |         debug_assert_ne!(
+   |         ^^^^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:244:3
+    |
+244 | #[derive(Clone, Copy)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:261:3
+    |
+261 | #[derive(Copy, Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:440:3
+    |
+440 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:458:3
+    |
+458 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert_eq` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:477:17
+    |
+477 |                 debug_assert_eq!(1, needle.len());
+    |                 ^^^^^^^^^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:542:3
+    |
+542 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `matches` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:562:9
+    |
+562 |         matches!(*self, PrefilterConfig::None)
+    |         ^^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:603:3
+    |
+603 | #[derive(Clone, Copy)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:757:3
+    |
+757 | #[derive(Clone, Copy)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:877:3
+    |
+877 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:959:3
+    |
+959 | #[derive(Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:236:3
+    |
+236 | #[derive(Debug, Clone)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:313:3
+    |
+313 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:386:3
+    |
+386 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:523:3
+    |
+523 | #[derive(Clone, Debug)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:653:3
+    |
+653 | #[derive(Clone, Debug, Default)]
+    |   ^^^^^^
+
+error: cannot find attribute `derive` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:119:3
+    |
+119 | #[derive(Clone, Copy, Debug)]
+    |   ^^^^^^
+
+error: cannot find macro `debug_assert` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:143:9
+    |
+143 |         debug_assert!(n < 32);
+    |         ^^^^^^^^^^^^
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:176:13
+    |
+176 |             core::mem::swap(&mut rare1, &mut rare2);
+    |             ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:177:13
+    |
+177 |             core::mem::swap(&mut index1, &mut index2);
+    |             ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:179:31
+    |
+179 |         let max = usize::from(core::u8::MAX);
+    |                               ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1011:15
+     |
+1011 |     haystack: core::marker::PhantomData<&'h [u8]>,
+     |               ^^^^ can't find crate
+     |
+     = note: the `mips-nintendo64-none` target may not be installed
+     = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+     = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1032:23
+     |
+1032 |             haystack: core::marker::PhantomData,
+     |                       ^^^^ can't find crate
+     |
+     = note: the `mips-nintendo64-none` target may not be installed
+     = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+     = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:57:13
+   |
+57 |             core::cmp::max(needle.len(), usize::from(max_index) + V::BYTES);
+   |             ^^^^ can't find crate
+   |
+   = note: the `mips-nintendo64-none` target may not be installed
+   = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+   = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:351:10
+    |
+351 | impl<'h> core::iter::FusedIterator for Memchr<'h> {}
+    |          ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:419:10
+    |
+419 | impl<'h> core::iter::FusedIterator for Memchr2<'h> {}
+    |          ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:496:10
+    |
+496 | impl<'h> core::iter::FusedIterator for Memchr3<'h> {}
+    |          ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:227:6
+    |
+227 | impl core::fmt::Debug for Searcher {
+    |      ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:228:27
+    |
+228 |     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+    |                           ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:228:52
+    |
+228 |     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+    |                                                    ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:739:6
+    |
+739 | impl core::fmt::Debug for Prefilter {
+    |      ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:740:27
+    |
+740 |     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+    |                           ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:740:52
+    |
+740 |     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+    |                                                    ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:918:23
+    |
+918 |             Err(_) => core::u32::MAX,
+    |                       ^^^^ can't find crate
+    |
+    = note: the `mips-nintendo64-none` target may not be installed
+    = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+    = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:17:33
+   |
+17 | pub(crate) trait Vector: Copy + core::fmt::Debug {
+   |                                 ^^^^ can't find crate
+   |
+   = note: the `mips-nintendo64-none` target may not be installed
+   = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+   = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0463]: can't find crate for `core`
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:84:35
+   |
+84 | pub(crate) trait MoveMask: Copy + core::fmt::Debug {
+   |                                   ^^^^ can't find crate
+   |
+   = note: the `mips-nintendo64-none` target may not be installed
+   = help: consider downloading the target with `rustup target add mips-nintendo64-none`
+   = help: consider building the standard library from source with `cargo build -Zbuild-std`
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:65:44
+   |
+65 |     pub fn find(&self, haystack: &[u8]) -> Option<usize> {
+   |                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:81:45
+   |
+81 |     pub fn rfind(&self, haystack: &[u8]) -> Option<usize> {
+   |                                             ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:131:10
+    |
+131 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:133:20
+    |
+133 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:201:10
+    |
+201 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:203:20
+    |
+203 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:310:14
+    |
+310 | impl<'a, 'h> Iterator for OneIter<'a, 'h> {
+    |              ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:314:27
+    |
+314 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:331:36
+    |
+331 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:336:14
+    |
+336 | impl<'a, 'h> DoubleEndedIterator for OneIter<'a, 'h> {
+    |              ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:338:32
+    |
+338 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:387:44
+    |
+387 |     pub fn find(&self, haystack: &[u8]) -> Option<usize> {
+    |                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:403:45
+    |
+403 |     pub fn rfind(&self, haystack: &[u8]) -> Option<usize> {
+    |                                             ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:441:10
+    |
+441 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:443:20
+    |
+443 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:507:10
+    |
+507 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:509:20
+    |
+509 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:575:14
+    |
+575 | impl<'a, 'h> Iterator for TwoIter<'a, 'h> {
+    |              ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:579:27
+    |
+579 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:587:36
+    |
+587 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:592:14
+    |
+592 | impl<'a, 'h> DoubleEndedIterator for TwoIter<'a, 'h> {
+    |              ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:594:32
+    |
+594 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:651:44
+    |
+651 |     pub fn find(&self, haystack: &[u8]) -> Option<usize> {
+    |                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:667:45
+    |
+667 |     pub fn rfind(&self, haystack: &[u8]) -> Option<usize> {
+    |                                             ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:705:10
+    |
+705 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:707:20
+    |
+707 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:771:10
+    |
+771 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:773:20
+    |
+773 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+26  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:843:14
+    |
+843 | impl<'a, 'h> Iterator for ThreeIter<'a, 'h> {
+    |              ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:847:27
+    |
+847 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:855:36
+    |
+855 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:860:14
+    |
+860 | impl<'a, 'h> DoubleEndedIterator for ThreeIter<'a, 'h> {
+    |              ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/memchr.rs:862:32
+    |
+862 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:45:34
+   |
+45 |     pub fn new(needle: &[u8]) -> Option<Finder> {
+   |                                  ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:56:52
+   |
+56 |     pub fn with_pair(needle: &[u8], pair: Pair) -> Option<Finder> {
+   |                                                    ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:69:54
+   |
+69 |     pub fn find_prefilter(&self, haystack: &[u8]) -> Option<usize> {
+   |                                                      ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:85:17
+   |
+85 |                 Some(aligned1) => aligned1,
+   |                 ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:92:17
+   |
+92 |                 Some(aligned_index2) => aligned_index2,
+   |                 ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:149:34
+    |
+149 |     pub fn new(needle: &[u8]) -> Option<Pair> {
+    |                                  ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:166:10
+    |
+166 |     ) -> Option<Pair> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:168:20
+    |
+168 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+15  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:218:10
+    |
+218 |     ) -> Option<Pair> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:224:20
+    |
+224 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+15  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:228:20
+    |
+228 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+15  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:231:20
+    |
+231 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+15  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:91:13
+   |
+91 |             Some(&first_byte) => first_byte,
+   |             ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:111:59
+    |
+111 |     pub fn find(&self, haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:156:10
+    |
+156 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:160:20
+    |
+160 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+56  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:170:24
+    |
+170 |                 return None;
+    |                        ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+56  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:189:13
+    |
+189 |             Some(&last_byte) => last_byte,
+    |             ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:209:60
+    |
+209 |     pub fn rfind(&self, haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:254:10
+    |
+254 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:258:20
+    |
+258 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+56  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:268:24
+    |
+268 |                 return None;
+    |                        ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+56  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:137:59
+    |
+137 |     pub fn find(&self, haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                           ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:138:34
+    |
+138 |         self.find_with_prefilter(None, haystack, needle)
+    |                                  ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:153:14
+    |
+153 |         pre: Option<Pre<'_>>,
+    |              ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:156:10
+    |
+156 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:176:18
+    |
+176 |         mut pre: Option<Pre<'_>>,
+    |                  ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:180:10
+    |
+180 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:185:13
+    |
+185 |             Some(last_byte) => last_byte,
+    |             ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:189:20
+    |
+189 |             if let Some(pre) = pre.as_mut() {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:195:32
+    |
+195 |                         return None;
+    |                                ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:222:9
+    |
+222 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:228:18
+    |
+228 |         mut pre: Option<Pre<'_>>,
+    |                  ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:232:10
+    |
+232 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:236:13
+    |
+236 |             Some(last_byte) => last_byte,
+    |             ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:239:20
+    |
+239 |             if let Some(pre) = pre.as_mut() {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:243:32
+    |
+243 |                         return None;
+    |                                ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:268:9
+    |
+268 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:301:60
+    |
+301 |     pub fn rfind(&self, haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:322:10
+    |
+322 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:328:13
+    |
+328 |             Some(&first_byte) => first_byte,
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:355:9
+    |
+355 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:364:10
+    |
+364 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:369:13
+    |
+369 |             Some(&first_byte) => first_byte,
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:393:9
+    |
+393 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+28  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:556:13
+    |
+556 |             Some(candidate_start) => candidate_start,
+    |             ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:147:10
+    |
+147 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:165:16
+    |
+165 |         if let Some(cur) = self.search_chunk(start, topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:214:20
+    |
+214 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:229:9
+    |
+229 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:258:10
+    |
+258 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:274:16
+    |
+274 |         if let Some(cur) = self.search_chunk(end.sub(V::BYTES), topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:320:20
+    |
+320 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:328:9
+    |
+328 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Fn` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:419:30
+    |
+419 |         mask_to_offset: impl Fn(V::Mask) -> usize,
+    |                              ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:420:10
+    |
+420 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:426:13
+    |
+426 |             None
+    |             ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:497:10
+    |
+497 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:515:16
+    |
+515 |         if let Some(cur) = self.search_chunk(start, topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:552:20
+    |
+552 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:567:9
+    |
+567 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:596:10
+    |
+596 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:612:16
+    |
+612 |         if let Some(cur) = self.search_chunk(end.sub(V::BYTES), topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:646:20
+    |
+646 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:654:9
+    |
+654 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Fn` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:673:30
+    |
+673 |         mask_to_offset: impl Fn(V::Mask) -> usize,
+    |                              ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:674:10
+    |
+674 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:684:13
+    |
+684 |             None
+    |             ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:769:10
+    |
+769 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:787:16
+    |
+787 |         if let Some(cur) = self.search_chunk(start, topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:834:20
+    |
+834 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:849:9
+    |
+849 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:878:10
+    |
+878 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:894:16
+    |
+894 |         if let Some(cur) = self.search_chunk(end.sub(V::BYTES), topos) {
+    |                ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:938:20
+    |
+938 |             if let Some(cur) = self.search_chunk(cur, topos) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:946:9
+    |
+946 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Fn` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:965:30
+    |
+965 |         mask_to_offset: impl Fn(V::Mask) -> usize,
+    |                              ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:966:10
+    |
+966 |     ) -> Option<*const u8> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:978:13
+    |
+978 |             None
+    |             ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+93  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Send` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1017:17
+     |
+1017 | unsafe impl<'h> Send for Iter<'h> {}
+     |                 ^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sync` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1022:17
+     |
+1022 | unsafe impl<'h> Sync for Iter<'h> {}
+     |                 ^^^^ not found in this scope
+
+error[E0405]: cannot find trait `FnMut` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1046:28
+     |
+1046 |         mut find_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                            ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1046:59
+     |
+1046 |         mut find_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                                                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1047:10
+     |
+1047 |     ) -> Option<usize> {
+     |          ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `FnMut` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1066:29
+     |
+1066 |         mut count_raw: impl FnMut(*const u8, *const u8) -> usize,
+     |                             ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `FnMut` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1085:29
+     |
+1085 |         mut rfind_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                             ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1085:60
+     |
+1085 |         mut rfind_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                                                            ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1086:10
+     |
+1086 |     ) -> Option<usize> {
+     |          ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1103:47
+     |
+1103 |     pub(crate) fn size_hint(&self) -> (usize, Option<usize>) {
+     |                                               ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `FnMut` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1127:24
+     |
+1127 |     mut find_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                        ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1127:55
+     |
+1127 |     mut find_raw: impl FnMut(*const u8, *const u8) -> Option<*const u8>,
+     |                                                       ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1128:6
+     |
+1128 | ) -> Option<usize> {
+     |      ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Fn` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1148:42
+     |
+1148 | pub(crate) unsafe fn fwd_byte_by_byte<F: Fn(u8) -> bool>(
+     |                                          ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1152:6
+     |
+1152 | ) -> Option<*const u8> {
+     |      ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1161:5
+     |
+1161 |     None
+     |     ^^^^ not found in this scope
+     |
+help: consider importing this unit variant
+     |
+93   + use crate::memmem::Prefilter::None;
+     |
+
+error[E0405]: cannot find trait `Fn` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1174:42
+     |
+1174 | pub(crate) unsafe fn rev_byte_by_byte<F: Fn(u8) -> bool>(
+     |                                          ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1178:6
+     |
+1178 | ) -> Option<*const u8> {
+     |      ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1188:5
+     |
+1188 |     None
+     |     ^^^^ not found in this scope
+     |
+help: consider importing this unit variant
+     |
+93   + use crate::memmem::Prefilter::None;
+     |
+
+error[E0405]: cannot find trait `Fn` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1199:44
+     |
+1199 | pub(crate) unsafe fn count_byte_by_byte<F: Fn(u8) -> bool>(
+     |                                            ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:84:10
+   |
+84 |     ) -> Option<usize> {
+   |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:105:20
+    |
+105 |             if let Some(chunki) = self.find_in_chunk(needle, cur, end, all) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:120:24
+    |
+120 |                 return None;
+    |                        ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:145:20
+    |
+145 |             if let Some(chunki) = m {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:149:9
+    |
+149 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:173:10
+    |
+173 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:193:20
+    |
+193 |             if let Some(chunki) = self.find_prefilter_in_chunk(cur) {
+    |                    ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:205:20
+    |
+205 |             if let Some(chunki) = self.find_prefilter_in_chunk(cur) {
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:209:9
+    |
+209 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:235:10
+    |
+235 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:248:24
+    |
+248 |                 return None;
+    |                        ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:255:9
+    |
+255 |         None
+    |         ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:269:65
+    |
+269 |     unsafe fn find_prefilter_in_chunk(&self, cur: *const u8) -> Option<usize> {
+    |                                                                 ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:279:20
+    |
+279 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+11  + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Sized` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/cow.rs:39:27
+   |
+39 |     pub(crate) fn new<B: ?Sized + AsRef<[u8]>>(bytes: &'a B) -> CowBytes<'a> {
+   |                           ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/cow.rs:39:35
+   |
+39 |     pub(crate) fn new<B: ?Sized + AsRef<[u8]>>(bytes: &'a B) -> CowBytes<'a> {
+   |                                   ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:27:47
+   |
+27 | pub fn memchr(needle: u8, haystack: &[u8]) -> Option<usize> {
+   |                                               ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:59:48
+   |
+59 | pub fn memrchr(needle: u8, haystack: &[u8]) -> Option<usize> {
+   |                                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:92:62
+   |
+92 | pub fn memchr2(needle1: u8, needle2: u8, haystack: &[u8]) -> Option<usize> {
+   |                                                              ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:125:63
+    |
+125 | pub fn memrchr2(needle1: u8, needle2: u8, haystack: &[u8]) -> Option<usize> {
+    |                                                               ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:163:6
+    |
+163 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:201:6
+    |
+201 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:308:10
+    |
+308 | impl<'h> Iterator for Memchr<'h> {
+    |          ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:312:27
+    |
+312 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:336:36
+    |
+336 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:341:10
+    |
+341 | impl<'h> DoubleEndedIterator for Memchr<'h> {
+    |          ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:343:32
+    |
+343 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:386:10
+    |
+386 | impl<'h> Iterator for Memchr2<'h> {
+    |          ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:390:27
+    |
+390 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:400:36
+    |
+400 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:405:10
+    |
+405 | impl<'h> DoubleEndedIterator for Memchr2<'h> {
+    |          ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:407:32
+    |
+407 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:461:10
+    |
+461 | impl<'h> Iterator for Memchr3<'h> {
+    |          ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:465:27
+    |
+465 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:477:36
+    |
+477 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `DoubleEndedIterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:482:10
+    |
+482 | impl<'h> DoubleEndedIterator for Memchr3<'h> {
+    |          ^^^^^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:484:32
+    |
+484 |     fn next_back(&mut self) -> Option<usize> {
+    |                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:508:6
+    |
+508 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:545:6
+    |
+545 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:579:6
+    |
+579 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:614:6
+    |
+614 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:652:6
+    |
+652 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memchr.rs:694:6
+    |
+694 | ) -> Option<*const u8> {
+    |      ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:69:13
+   |
+69 |             Some(pair) => pair,
+   |             ^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:159:53
+    |
+159 |                 Searcher::twoway(needle, rabinkarp, None)
+    |                                                     ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+1   + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:177:19
+    |
+177 |         prestrat: Option<Prefilter>,
+    |                   ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:186:13
+    |
+186 |             Some(prestrat) => {
+    |             ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:215:10
+    |
+215 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:217:13
+    |
+217 |             None
+    |             ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+1   + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:278:6
+    |
+278 | ) -> Option<usize>;
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:291:6
+    |
+291 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:306:6
+    |
+306 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:323:6
+    |
+323 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:344:6
+    |
+344 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:497:10
+    |
+497 |     ) -> Option<usize> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:499:20
+    |
+499 |             return None;
+    |                    ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+1   + use crate::memmem::Prefilter::None;
+    |
+
+error[E0405]: cannot find trait `Default` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:553:6
+    |
+553 | impl Default for PrefilterConfig {
+    |      ^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:619:10
+    |
+619 |     ) -> Option<Prefilter> {
+    |          ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `None` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:631:13
+    |
+631 |             None
+    |             ^^^^ not found in this scope
+    |
+help: consider importing this unit variant
+    |
+1   + use crate::memmem::Prefilter::None;
+    |
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:717:40
+    |
+717 |     fn find(&self, haystack: &[u8]) -> Option<usize> {
+    |                                        ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:727:47
+    |
+727 |     fn find_simple(&self, haystack: &[u8]) -> Option<usize> {
+    |                                               ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:777:54
+    |
+777 |     unsafe fn(strat: &Prefilter, haystack: &[u8]) -> Option<usize>;
+    |                                                      ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:788:6
+    |
+788 | ) -> Option<usize> {
+    |      ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Err` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:918:13
+    |
+918 |             Err(_) => core::u32::MAX,
+    |             ^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Ok` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:919:13
+    |
+919 |             Ok(skipped) => self.skipped.saturating_add(skipped),
+    |             ^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:970:55
+    |
+970 |     pub(crate) fn find(&mut self, haystack: &[u8]) -> Option<usize> {
+    |                                                       ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:116:35
+    |
+116 | pub fn find_iter<'h, 'n, N: 'n + ?Sized + AsRef<[u8]>>(
+    |                                   ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:116:43
+    |
+116 | pub fn find_iter<'h, 'n, N: 'n + ?Sized + AsRef<[u8]>>(
+    |                                           ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:150:36
+    |
+150 | pub fn rfind_iter<'h, 'n, N: 'n + ?Sized + AsRef<[u8]>>(
+    |                                    ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:150:44
+    |
+150 | pub fn rfind_iter<'h, 'n, N: 'n + ?Sized + AsRef<[u8]>>(
+    |                                            ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:185:48
+    |
+185 | pub fn find(haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:222:49
+    |
+222 | pub fn rfind(haystack: &[u8], needle: &[u8]) -> Option<usize> {
+    |                                                 ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:273:14
+    |
+273 | impl<'h, 'n> Iterator for FindIter<'h, 'n> {
+    |              ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:276:27
+    |
+276 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:288:36
+    |
+288 |     fn size_hint(&self) -> (usize, Option<usize>) {
+    |                                    ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:294:13
+    |
+294 |             Some(haystack_len) => match self.finder.needle().len() {
+    |             ^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:319:10
+    |
+319 |     pos: Option<usize>,
+    |          ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Iterator` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:350:14
+    |
+350 | impl<'h, 'n> Iterator for FindRevIter<'h, 'n> {
+    |              ^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:353:27
+    |
+353 |     fn next(&mut self) -> Option<usize> {
+    |                           ^^^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:356:13
+    |
+356 |             Some(pos) => pos,
+    |             ^^^^ not found in this scope
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:361:13
+    |
+361 |             Some(i) => {
+    |             ^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:395:20
+    |
+395 |     pub fn new<B: ?Sized + AsRef<[u8]>>(needle: &'n B) -> Finder<'n> {
+    |                    ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:395:28
+    |
+395 |     pub fn new<B: ?Sized + AsRef<[u8]>>(needle: &'n B) -> Finder<'n> {
+    |                            ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:424:44
+    |
+424 |     pub fn find(&self, haystack: &[u8]) -> Option<usize> {
+    |                                            ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:532:20
+    |
+532 |     pub fn new<B: ?Sized + AsRef<[u8]>>(needle: &'n B) -> FinderRev<'n> {
+    |                    ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:532:28
+    |
+532 |     pub fn new<B: ?Sized + AsRef<[u8]>>(needle: &'n B) -> FinderRev<'n> {
+    |                            ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:563:21
+    |
+563 |     pub fn rfind<B: AsRef<[u8]>>(&self, haystack: B) -> Option<usize> {
+    |                     ^^^^^ not found in this scope
+
+error[E0412]: cannot find type `Option` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:563:57
+    |
+563 |     pub fn rfind<B: AsRef<[u8]>>(&self, haystack: B) -> Option<usize> {
+    |                                                         ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:666:34
+    |
+666 |     pub fn build_forward<'n, B: ?Sized + AsRef<[u8]>>(
+    |                                  ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:666:42
+    |
+666 |     pub fn build_forward<'n, B: ?Sized + AsRef<[u8]>>(
+    |                                          ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:679:13
+    |
+679 |         B: ?Sized + AsRef<[u8]>,
+    |             ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:679:21
+    |
+679 |         B: ?Sized + AsRef<[u8]>,
+    |                     ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Sized` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:694:34
+    |
+694 |     pub fn build_reverse<'n, B: ?Sized + AsRef<[u8]>>(
+    |                                  ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:694:42
+    |
+694 |     pub fn build_reverse<'n, B: ?Sized + AsRef<[u8]>>(
+    |                                          ^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Copy` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:17:26
+   |
+17 | pub(crate) trait Vector: Copy + core::fmt::Debug {
+   |                          ^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Copy` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/vector.rs:84:28
+   |
+84 | pub(crate) trait MoveMask: Copy + core::fmt::Debug {
+   |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:61:9
+   |
+61 |         Some(Finder { pair, byte1, byte2 })
+   |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+  --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:99:20
+   |
+99 |             return Some(aligned1);
+   |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:196:9
+    |
+196 |         Some(Pair { index1, index2 })
+    |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/packedpair/mod.rs:233:9
+    |
+233 |         Some(Pair { index1, index2 })
+    |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:118:13
+    |
+118 |             Some(found.distance(hstart))
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:167:24
+    |
+167 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:216:13
+    |
+216 |             Some(found.distance(hstart))
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/rabinkarp.rs:265:24
+    |
+265 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:184:28
+    |
+184 |             None => return Some(pos),
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:216:28
+    |
+216 |                     return Some(pos);
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:235:28
+    |
+235 |             None => return Some(pos),
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:265:24
+    |
+265 |                 return Some(pos);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:327:28
+    |
+327 |             None => return Some(pos),
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:349:28
+    |
+349 |                     return Some(pos - nlen);
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:368:28
+    |
+368 |             None => return Some(pos),
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/all/twoway.rs:388:28
+    |
+388 |                     return Some(pos - nlen);
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:166:20
+    |
+166 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:189:32
+    |
+189 |                         return Some(cur.add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:194:32
+    |
+194 |                         return Some(cur.add(1 * V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:199:32
+    |
+199 |                         return Some(cur.add(2 * V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:204:28
+    |
+204 |                     return Some(cur.add(3 * V::BYTES).add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:215:24
+    |
+215 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:275:20
+    |
+275 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:298:32
+    |
+298 |                         return Some(cur.add(3 * V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:303:32
+    |
+303 |                         return Some(cur.add(2 * V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:308:32
+    |
+308 |                         return Some(cur.add(1 * V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:313:28
+    |
+313 |                     return Some(cur.add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:321:24
+    |
+321 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:424:13
+    |
+424 |             Some(cur.add(mask_to_offset(mask)))
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:516:20
+    |
+516 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:537:32
+    |
+537 |                         return Some(cur.add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:542:28
+    |
+542 |                     return Some(cur.add(V::BYTES).add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:553:24
+    |
+553 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:613:20
+    |
+613 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:634:32
+    |
+634 |                         return Some(cur.add(V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:639:28
+    |
+639 |                     return Some(cur.add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:647:24
+    |
+647 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:682:13
+    |
+682 |             Some(cur.add(mask_to_offset(mask1.or(mask2))))
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:788:20
+    |
+788 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:816:32
+    |
+816 |                         return Some(cur.add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:824:28
+    |
+824 |                     return Some(cur.add(V::BYTES).add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:835:24
+    |
+835 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:895:20
+    |
+895 |             return Some(cur);
+    |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:923:32
+    |
+923 |                         return Some(cur.add(V::BYTES).add(topos(mask)));
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:931:28
+    |
+931 |                     return Some(cur.add(topos(mask)));
+    |                            ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:939:24
+    |
+939 |                 return Some(cur);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:976:13
+    |
+976 |             Some(cur.add(mask_to_offset(mask1.or(mask2).or(mask3))))
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1059:9
+     |
+1059 |         Some(result)
+     |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1098:9
+     |
+1098 |         Some(result)
+     |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1104:13
+     |
+1104 |         (0, Some(self.end.as_usize().saturating_sub(self.start.as_usize())))
+     |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1135:5
+     |
+1135 |     Some(found.distance(start))
+     |     ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1157:20
+     |
+1157 |             return Some(ptr);
+     |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/memchr.rs:1185:20
+     |
+1185 |             return Some(ptr);
+     |                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:106:24
+    |
+106 |                 return Some(matched(start, cur, chunki));
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:146:24
+    |
+146 |                 return Some(matched(start, cur, chunki));
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:194:24
+    |
+194 |                 return Some(matched(start, cur, chunki));
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:206:24
+    |
+206 |                 return Some(matched(start, cur, chunki));
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:251:24
+    |
+251 |                 return Some(offset);
+    |                        ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/arch/generic/packedpair.rs:281:9
+    |
+281 |         Some(offsets.first_offset())
+    |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:292:5
+    |
+292 |     Some(0)
+    |     ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:351:36
+    |
+351 |         finder.find_with_prefilter(Some(pre), haystack, needle)
+    |                                    ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:502:39
+    |
+502 |             SearcherRevKind::Empty => Some(haystack.len()),
+    |                                       ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/searcher.rs:639:13
+    |
+639 |             Some(Prefilter { call, kind, rarest_byte, rarest_offset })
+    |             ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:285:9
+    |
+285 |         Some(pos)
+    |         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:293:25
+    |
+293 |             None => (0, Some(0)),
+    |                         ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:301:35
+    |
+301 |                 needle_len => (0, Some(haystack_len / needle_len)),
+    |                                   ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:328:19
+    |
+328 |         let pos = Some(haystack.len());
+    |                   ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:365:32
+    |
+365 |                     self.pos = Some(i);
+    |                                ^^^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+   --> /home/kelvin/.cargo/registry/src/index.crates.io-6f17d22bba15001f/memchr-2.7.1/src/memmem/mod.rs:367:17
+    |
+367 |                 Some(i)
+    |                 ^^^^ not found in this scope
+
+Some errors have detailed explanations: E0405, E0412, E0425, E0463, E0531.
+For more information about an error, try `rustc --explain E0405`.
+error: could not compile `memchr` (lib) due to 446 previous errors
