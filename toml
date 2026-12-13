@@ -1,0 +1,24 @@
+# Default compilation target
+[build]
+target = "mips-nintendo64-none.json"
+jobs = 4
+
+[unstable]
+json-target-spec = true
+
+# Terminal output
+[term]
+color = "auto"
+verbose = false
+quiet = false
+
+# Future Rust compatibility warnings
+[future-incompat-report]
+frequency = "always"
+
+# Convenient build commands
+[alias]
+b = "build"
+br = "build --release"
+check-host = "check --target x86_64-unknown-linux-gnu"
+tree = "tree"
