@@ -18,3 +18,12 @@
   "target-pointer-width": "32",
   "vendor": "libdragon"
 }
+total 32
+drwxr-xr-x 8 kelvin kelvin 4096 Dec 12 21:49 .
+drwxr-xr-x 4 kelvin kelvin 4096 Dec 12 21:49 ..
+drwxr-xr-x 2 kelvin kelvin 4096 Dec 12 21:49 bin
+drwxr-xr-x 2 kelvin kelvin 4096 Dec 12 21:49 include
+drwxr-xr-x 4 kelvin kelvin 4096 Dec 12 21:49 lib
+drwxr-xr-x 3 kelvin kelvin 4096 Dec 12 21:49 libexec
+drwxr-xr-x 5 kelvin kelvin 4096 Dec 12 21:49 mips64-libdragon-elf
+drwxr-xr-x 6 kelvin kelvin 4096 Dec 12 21:49 share
