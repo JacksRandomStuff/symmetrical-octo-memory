@@ -1,0 +1,6 @@
+total 131044
+drwxr-xr-x 4 kelvin kelvin      4096 Dec 12 21:49 .
+drwxr-xr-x 3 kelvin kelvin      4096 Dec 12 21:49 ..
+-rw-r--r-- 1 kelvin kelvin 134168116 Dec 12 21:49 gcc-toolchain-mips64-x86_64.zip
+drwxr-xr-x 2 kelvin kelvin      4096 Dec 12 21:49 libdragon_build
+drwxr-xr-x 8 kelvin kelvin      4096 Dec 12 21:49 toolchain
