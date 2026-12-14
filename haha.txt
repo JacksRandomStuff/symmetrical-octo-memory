@@ -1,0 +1,1 @@
+[libdragon-sys 0.1.0] cargo:rustc-env=N64_INST=/home/kelvin/IsometricMario/target/mips-nintendo64-none/debug/build/libdragon-sys-680f0dbaaf1c6ff9/out/toolchain
