@@ -1,0 +1,14 @@
+warning: unused config key `unstable.json-target-spec` in `/home/kelvin/IsometricMario/.cargo/config.toml`
+   Compiling libdragon-sys v0.1.0 (https://github.com/sarchar/libdragon-rs.git#63ca1826)
+error: failed to run custom build command for `libdragon-sys v0.1.0 (https://github.com/sarchar/libdragon-rs.git#63ca1826)`
+
+Caused by:
+  process didn't exit successfully: `/home/kelvin/IsometricMario/target/debug/build/libdragon-sys-6b9c0d7dc218358b/build-script-build` (exit status: 1)
+  --- stdout
+  cargo:rustc-env=N64_INST=/home/kelvin/IsometricMario/target/mips-nintendo64-none/debug/build/libdragon-sys-680f0dbaaf1c6ff9/out/toolchain
+
+  --- stderr
+  N64_INST=/home/kelvin/IsometricMario/target/mips-nintendo64-none/debug/build/libdragon-sys-680f0dbaaf1c6ff9/out/toolchain
+  Skipping download
+  Skipping extract
+  There was an error building libdragon
