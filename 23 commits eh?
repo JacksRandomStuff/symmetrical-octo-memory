@@ -1,0 +1,55 @@
+set dotenv-filename := ".libdragon-env"
+set export := false
+
+import? '.libdragon-just'
+
+# Default command
+default:
+    @just --list
+
+# Verify required tools
+check:
+    @cargo --version
+    @rustc --version
+    @just --version
+
+# Debug build
+build: check
+    cargo build
+    @just lb-finish-rom
+
+# Optimized build
+build-release: check
+    cargo build --release
+    @just lb-finish-rom
+
+# Debug build with verbose diagnostics
+build-verbose: check
+    cargo build --verbose
+    @just lb-finish-rom
+
+# Release build with verbose diagnostics
+build-release-verbose: check
+    cargo build --release --verbose
+    @just lb-finish-rom
+
+# Run Rust formatting checks
+format-check:
+    cargo fmt --all -- --check
+
+# Automatically format Rust files
+format:
+    cargo fmt --all
+
+# Check project without producing a rom
+check-code:
+    cargo check
+
+# Remove generated
+clean:
+    cargo clean
+
+# Fully local verification
+verify: format-check check-code
+    cargo-build
+    @just lb-finish-rom
